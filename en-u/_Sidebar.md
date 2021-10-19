@@ -5,5 +5,5 @@
 
 ### Pages
 
-* **[Import Unity Package](https://github.com/manjav/GameHub/wiki/Import-Unity-Package)**
+* **[Import Unity Package](https://github.com/manjav/GameHub/wiki/Installation)**
 * **[Tournament](https://github.com/manjav/GameHub/wiki/Tournament-(Unity))**

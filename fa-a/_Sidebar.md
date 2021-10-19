@@ -5,5 +5,5 @@
 
 ### Pages
 
-* **[وارد کردن کتابخانه](https://github.com/manjav/GameHub/wiki/وارد-کردن-کتابخانه**
+* **[وارد کردن کتابخانه](https://github.com/manjav/GameHub/wiki/نصب)**
 * **[تورنومنت](https://github.com/manjav/GameHub/wiki/تورنومنت)**

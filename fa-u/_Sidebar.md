@@ -5,5 +5,5 @@
 
 ### Pages
 
-* **[وارد کردن پکیج یونیتی](https://github.com/manjav/GameHub/wiki/وارد-کردن-پکیج-یونیتی)**
+* **[وارد کردن پکیج یونیتی](https://github.com/manjav/GameHub/wiki/نصب-(یونیتی))**
 * **[تورنومنت](https://github.com/manjav/GameHub/wiki/تورنومنت-(یونیتی))**
