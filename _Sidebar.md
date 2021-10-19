@@ -5,5 +5,5 @@
 
 ### Pages
 
-* **[Introduction](https://github.com/manjav/GameHub/wiki/Home)**
-* **[Tournament](https://github.com/manjav/GameHub/wiki/a2)**
+* **[Installation](https://github.com/manjav/GameHub/wiki)**
+* **[Tournament](https://github.com/manjav/GameHub/wiki/Tournament)**
