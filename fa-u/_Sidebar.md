@@ -5,5 +5,5 @@
 
 ### Pages
 
-* **[وارد کردن کتابخانه](https://github.com/manjav/GameHub/wiki/fa-u/وارد-کردن-کتابخانه)**
-* **[تورنومنت](https://github.com/manjav/GameHub/wiki/fa-u/تورنومنت)**
+* **[وارد کردن پکیج یونیتی](https://github.com/manjav/GameHub/wiki/وارد-کردن-پکیج-یونیتی)**
+* **[تورنومنت](https://github.com/manjav/GameHub/wiki/تورنومنت-(یونیتی))**

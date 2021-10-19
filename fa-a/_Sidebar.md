@@ -5,5 +5,5 @@
 
 ### Pages
 
-* **[وارد کردن کتابخانه](https://github.com/manjav/GameHub/wiki/fa-a/وارد-کردن-کتابخانه**
-* **[تورنومنت](https://github.com/manjav/GameHub/wiki/fa-a/تورنومنت)**
+* **[وارد کردن کتابخانه](https://github.com/manjav/GameHub/wiki/وارد-کردن-کتابخانه**
+* **[تورنومنت](https://github.com/manjav/GameHub/wiki/تورنومنت)**
