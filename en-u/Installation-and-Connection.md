@@ -1,20 +1,22 @@
 <br/><br/>
-You can consume a product just by calling `Consume` function in `Payment` class:
+Welcome to the step by step tutorial on installing “GameHub” sdk for Unity.
+<br/>
 
-`purchaseToken` -> You get this token in data of purchase result on [previous step](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/Purchase-or-Subscribe), when player purchases a product. Also you can simple query purchased products by that particular player, using getPurchasedProducts in Payment class, which also gives you purchaseToken to consume. You can read more about querying purchased products from here.  
+### I. Downloading and importing [Unity package:](releases) :<br/><br/>
 
-Using async :  
+<p style="text-align:right"><img src="https://github.com/manjav/GameHub/blob/master/images/import-package.png?raw=true"/></p>
+<br/>
+
+***
+<br/>
+
+### II. Connect :
+<br/>
+
+The GameHub service allows your game to connect Bazaar directly in order to  participate players to sub-services. You should create an instance of “GameHub” inside the Start or Awake method and then connect to the service.
+<br/>
+
 ```c#
-var result = await payment.Consume(purchaseToken);
-Debug.Log($"{result.message}, {result.stackTrace}");
-```
-
-Using callback :
-```c#
-_ = payment.Consume(purchaseToken, OnConsumeComlete);
-
-void OnConsumeComlete(Result result)
-{
-    Debug.Log($"{result.message}, {result.stackTrace}");
-}
+var gameHub = new GameHub();
+var result = await gameHub.Connect();
 ```
