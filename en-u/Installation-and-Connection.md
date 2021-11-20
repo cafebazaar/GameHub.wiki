@@ -4,7 +4,7 @@ Welcome to the step by step tutorial on installing “GameHub” sdk for Unity.
 
 ### I. Downloading and importing [Unity package:](releases) :<br/><br/>
 
-<p style="text-align:right"><img src="https://github.com/manjav/GameHub/blob/master/images/import-package.png?raw=true"/></p>
+<p style="text-align:right"><img src="https://github.com/cafebazaar/GameHub/blob/master/images/import-package.png?raw=true"/></p>
 <br/>
 
 ***
