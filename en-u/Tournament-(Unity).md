@@ -13,7 +13,7 @@ matchId: The specific ID of each competition you receive from the panel.<br/><br
 `Metadata`: Extra data for developer usage<br/>
 `Score`: any amount of information on a competition on your behalf to identify with a competition at the end of it. (The cheating rate of users can be minimized by sending the specific ID of the completion in online two-player mode) <br/><br/>
 `Note:` that you cannot conduct two games simultaneously.  
-```c#
+```js
 var result = await gameHub.StartTournamentMatch("OgMSbLOC", "metadata");
 if (result.status == Result.Status.Success)
 {
@@ -30,7 +30,7 @@ After the match is finished, apply the following command. The entering codes are
 `sessionId`: The unique Id that you received from `StartTournametMatch` result.  
 `score`: a number between 0~1. 0 is the value for beating and 1 is the value for the winning of the player. In versus games when the points of two players are equal, the value of 0.5 should be considered. 
 <br/><br/>`Note:` The duration between Start and End method calls must be greater than the “minimum competition time” in the panel.
-```c#
+```js
 var result = await gameHub.EndTournamentMatch(reservedSessionId, 0.4f);
 Log(result.toString());
 
@@ -41,7 +41,7 @@ Log(result.toString());
 ### Ranking Display: 
 Using the following command to appear the ranking of the last active tournament in the CafeBazaar app.
 
- ```c#
+```js
 gameHub.ShowLastTournamentRanking();
 ```
 
@@ -49,7 +49,7 @@ gameHub.ShowLastTournamentRanking();
 ### Get Ranking Data: 
 Using get-ranking-data to generate your own leaderboard on your game.
 
-```c#
+```js
 public async void GetLastTournamentRanking()
 {
     var result = await gameHub.GetLastTournamentRanking();

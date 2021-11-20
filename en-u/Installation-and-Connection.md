@@ -16,7 +16,7 @@ Welcome to the step by step tutorial on installing “GameHub” sdk for Unity.
 The GameHub service allows your game to connect Bazaar directly in order to  participate players to sub-services. You should create an instance of “GameHub” inside the Start or Awake method and then connect to the service.
 <br/>
 
-```c#
+```js
 var gameHub = new GameHub();
 var result = await gameHub.Connect();
 ```
