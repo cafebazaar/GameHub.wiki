@@ -2,9 +2,7 @@
 | --------------------- | --------------------- |
 | <div align="center">[English](https://github.com/cafebazaar/GameHub/wiki) / [فارسی](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال)</div> | <div align="center">[English](https://github.com/cafebazaar/GameHub/wiki/Installation-and-Connection) / [فارسی](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال-(یونیتی))</div> |
 ***
-
 <div align="right">
-
 فهرست صفحات
 <br/>
 
