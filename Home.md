@@ -1,7 +1,5 @@
-Welcome to the GameHub wiki!
 
-<br/><br/>
-Welcome to the step by step tutorial on installing “GameHub” sdk for Unity.
+Welcome to the step by step tutorial on installing “ GameHub ” sdk.
 <br/>
 
 ### I. Add Library :<br/><br/>

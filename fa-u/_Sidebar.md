@@ -3,15 +3,11 @@
 | <div align="center">[English](https://github.com/cafebazaar/GameHub/wiki) / [فارسی](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال)</div> | <div align="center">[English](https://github.com/cafebazaar/GameHub/wiki/Installation-and-Connection) / [فارسی](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال-(یونیتی))</div> |
 ***
 
-
-<div align="right"><b><font size="2">
+<div align="right">
 
 فهرست صفحات
-
 <br/>
 
-[نصب و اتصال ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال-(یونیتی))
-
-[تورنومنت ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/تورنومنت-(یونیتی))
-
-</b></div>
+[<b>نصب و اتصال</b> ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال-(یونیتی))<br/>
+[<b>تورنومنت</b> ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/تورنومنت-(یونیتی))
+</div>
