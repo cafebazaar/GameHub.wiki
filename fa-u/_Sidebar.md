@@ -4,7 +4,14 @@
 ***
 
 
-### Pages
+<div align="right"><b><font size="2">
 
-* **[نصب و اتصال](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال-(یونیتی))**
-* **[تورنومنت](https://github.com/cafebazaar/GameHub/wiki/تورنومنت-(یونیتی))**
+فهرست صفحات
+
+<br/>
+
+[نصب و اتصال ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال-(یونیتی))
+
+[تورنومنت ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/تورنومنت-(یونیتی))
+
+</b></div>
