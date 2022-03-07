@@ -1,8 +1,7 @@
 
 Welcome to the step by step tutorial on installing “ GameHub ” SDK.
-<br/>
 
-### I. Add Library<br/><br/>
+### I. Add Library<br/>
 
 Add GameHub dependency to ‍`dependencies‍` node in `app/build.gradle`
 
@@ -11,11 +10,8 @@ dependencies {
    implementation 'com.github.cafebazaar:GameHub:x.x.x'
 }
 ```
-***
-<br/>
 
 ### II. Connect
-<br/>
 
 The GameHub service allows your game to you connect Bazaar directly in order to participate players to sub-services. You should create an instance of “GameHub”. You can create it inside the `onCreate` method and then connect to the service anywhere.
 <br/>
