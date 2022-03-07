@@ -1,13 +1,11 @@
-<br/><br/>
+Tournament is one of the GameHub services. In this service, the competition between players of different games takes place in a joint tournament. Players earn points when participating in the competitions or challenges presented by game developers as CafeBazaar Tournament and will be able to upgrade their rank and claim awards after accumulating the points in the leaderboard presented by Cafebazaar app.
 
-Tournament is one of the GameHub services. In this service, the competition between players of different games takes place in a joint tournament. Players earn points when participation in the competitions or challenges presented by game developers as CafeBazaar Tournament and will be able to upgrade their rank and claim awards after accumulating the points in the leaderboard presented by cafebazaar app.
-<br/><br/>
 
-### Getting `matchId` :
+### Getting `matchId`
 By defining a match on the tournament page, you will receive `matchId`. When defining a competition, the “minimum competition time” is required which is the required time to finish every match in the fastest way disregarding the points.
-<br/><br/>
 
-### Start Match :
+
+### Start Match 
 When the match starts, call the below code. If successful, you will receive a message containing a unique “sessionld” of your match. Arguments are:
 matchId: The specific ID of each competition you receive from the panel.<br/><br/>
 `Metadata`: Extra data for developer usage<br/>
@@ -25,8 +23,7 @@ gameHub.startTournamentMatch(this, callback, "OgMSbLOC", "extra");
 // Start => Status: 0, SessionId: r767kl4D, MatchId: OgMSbLOC, MetaData: extra
 ```
 
-<br/><br/>
-### End Match :
+### End Match 
 After the match is finished, apply the following command. The entering codes are:<br/>
 `sessionId`: The unique Id that you received from `StartTournametMatch` result.  
 `score`: a number between 0~1. 0 is the value for beating and 1 is the value for the winning of the player. In versus games when the points of two players are equal, the value of 0.5 should be considered. 
@@ -46,9 +43,8 @@ gameHub.endTournamentMatch(callback, reservedSessionId, 0.5f);
 // Status: 0, SessionId: r767kl4D, MatchId: OgMSbLOC, MetaData: extra
 ```
 
-<br/><br/>
-### Ranking Display: 
-Using the following command to appear the ranking of the last active tournament in the CafeBazaar app.
+### Display Ranking 
+Use the following command to appear the ranking of the last active tournament in the CafeBazaar app.
 
 ```js
 gameHub.showTournamentRanking(getApplicationContext(), "-1", (status, message, stackTrace) -> {
@@ -56,9 +52,8 @@ gameHub.showTournamentRanking(getApplicationContext(), "-1", (status, message, s
 });
 ```
 
-<br/><br/>
-### Get Ranking Data: 
-Using get-ranking-data to generate your own leaderboard on your game.
+### Get Ranking Data
+Use get-ranking-data to generate your own leaderboard on your game.
 
 ```js
 gameHub.getTournamentRanking(getApplicationContext(), "-1", (status, message, stackTrace, rankItems) -> {
