@@ -1,7 +1,7 @@
 Tournament is one of the GameHub services. In this service, the competition between players of different games takes place in a joint tournament. Players earn points when participating in the competitions or challenges presented by game developers as CafeBazaar Tournament and will be able to upgrade their rank and claim awards after accumulating the points in the leaderboard presented by Cafebazaar app.
 
 
-### Getting `matchId`
+### Get `matchId`
 By defining a match on the tournament page, you will receive `matchId`. When defining a competition, the “minimum competition time” is required which is the required time to finish every match in the fastest way disregarding the points.
 
 
