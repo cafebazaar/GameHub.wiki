@@ -7,3 +7,4 @@
 
 * **[Installation and Connection](https://github.com/cafebazaar/GameHub/wiki/Installation-and-Connection)**
 * **[Tournament](https://github.com/cafebazaar/GameHub/wiki/Tournament-(Unity))**
+* **[Event](https://github.com/cafebazaar/GameHub/wiki/Event-(Unity))**

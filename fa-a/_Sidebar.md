@@ -9,5 +9,6 @@
 <br/>
 
 [<b>نصب و اتصال</b> ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/نصب-و-اتصال)<br/>
-[<b>تورنومنت</b> ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/تورنومنت)
+[<b>تورنومنت</b> ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/تورنومنت)<br/>
+[<b>ایونت</b> ‌ ‌ ‌■](https://github.com/cafebazaar/GameHub/wiki/ایونت)
 </div>

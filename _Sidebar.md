@@ -8,4 +8,4 @@
 
 * [Installation and Connection](https://github.com/cafebazaar/GameHub/wiki)
 * [Tournament](https://github.com/cafebazaar/GameHub/wiki/Tournament)
-* [Event](https://github.com/cafebazaar/GameHub/wiki/%D8%A7%DB%8C%D9%88%D9%86%D8%AA)
+* [Event](https://github.com/cafebazaar/GameHub/wiki/Event)
