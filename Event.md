@@ -1,30 +1,19 @@
-## <div dir="rtl">ایونت یا رویداد چیست؟</div>
+## What is the Event?
 
-<div dir="rtl">
-رویدادهای بازی مثل جمع کردن سکه، رفتن به مرحله خاصی از بازی و … که در یک بازه زمانی مشخص برگزار می‌شود. این امکان برای توسعه دهنده‌های بازی‌ها فراهم شده است که بتوانند ایونت‌های بازی خود را در صفحات اصلی کافه بازار در دسترس کاربران قرار دهند.
+Game events such as collecting coins, unlocking new levels etc which take place over a period of time. It is possible for game developers to promote the game events within the main pages of the CafeBazaar.
 
-از طریق صفحه جزییات ایونت می‌توانید توضیحات ایونت، زمان باقی مانده، عکس و ویدیوی مرتبط با ایونت را نمایش دهید.
+In the Event details page event descriptions, the remaining time, photos and videos related to the Event can be provided.
 
-</div>
+## Implementations
+To use the Event service features, first add the GameHub library to your project, according to the documentation guide.
+[Installation and connection](https://github.com/cafebazaar/GameHub/wiki)
 
-## <div dir="rtl">پیاده‌سازی</div>
-<div dir="rtl">
-برای استفاده از امکانات سرویس ایونت، طبق راهنمای ذکر شده در مستندات، ابتدا کتابخانه GameHub را به پروژه خود اضافه کنید.   
+### I. Get a list of the active Events
+You can get the list of your game’s active Events  that are currently active in CafeBazaar by package name via the following command:
 
-[نصب و اتصال](https://github.com/cafebazaar/GameHub/wiki/%D9%86%D8%B5%D8%A8-%D9%88-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84)
-</div>
+Input:
+Context 
 
-### <div dir="rtl">۱. دریافت لیست ایونت های فعال در کافه بازار</div>
-
-<div dir="rtl">
-شما می‌توانید لیست ایونت‌های بازی خود را که در حال حاضر در کافه بازار فعال هستند را از طریق دستور زیر دریافت نمایید.
-</div>
-
-<div dir="rtl">
-مقادیر ورودی:
-
-<b>packageName (String) :</b> پکیج نیم بازی مورد نظر
-</div>
 
 ```java
  public void getEvents(View view) {
@@ -33,7 +22,7 @@
     }
 ```
 
-<div dir="rtl">خروجی:</div> 
+Output:
 <br/>
 
 ```js
@@ -48,17 +37,12 @@
 }
 ```
 
-### <div dir="rtl">۲. اعلان انجام ایونت توسط کاربر</div>
+### II. Notify Event done by user
+If the user participated in the game Event and completed the steps, invoke the following command so that CafeBazaar will be informed about the Event done by the user.
+Note that before calling this command, the user must be logged in to her/his account in CafeBazaar.
 
-<div dir="rtl">
-در صورتی که کاربر از طریق کافه بازار در ایونت بازی شرکت کرد و مراحل آن را به پایان رساند، دستور زیر را فراخوانی کنید تا کافه بازار از انجام ایونت توسط کاربر اطلاع پیدا کند. توجه کنید که قبل از فراخوانی این دستور لازم است کاربر وارد حساب کاربری خود در کافه بازار شده باشد.
-</div>
-
-<div dir="rtl">
-مقادیر ورودی:
-
-<b>eventId (String): </b> آیدی ایونت که از طریق کافه بازار در اختیار شما قرار گرفته است
-</div>
+Input:
+EventId (String): Event ID provided to you by CafeBazaar
 
 
 ```java
@@ -67,5 +51,5 @@
                 Log.i(Logger.TAG, String.format("eventDoneNotify => Status: %d, Message: %s, StackTrace: %s", status, message, stackTrace)));
     }
 ```
-<div dir="rtl">خروجی:</div> 
-<div dir="rtl">دریافت ریسپانس کد ۲۰۰</div> 
+Output:
+Response code 200
