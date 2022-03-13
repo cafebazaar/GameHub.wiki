@@ -46,7 +46,7 @@ Use get-ranking-data to generate your own leaderboard on your game.
 public async void GetLastTournamentRanking()
 {
     var result = await gameHub.GetLastTournamentRanking();
-    Log(result.toString());
+    Debug.Log(result.toString());
 }
 
 // Status: 0, Message: getTournamentRanking, StackTrace: 
